@@ -16,30 +16,30 @@ eMobility VMSP OCPI APIs. This set of APIs are for North Americas Region. These 
 Run the following command to install the package and automatically add the dependency to your composer.json file:
 
 ```bash
-composer require "shell/vmsp-sdk:0.0.1"
+composer require "shell/vmsp-sdk:1.0.0"
 ```
 
 Or add it to the composer.json file manually as given below:
 
 ```json
 "require": {
-    "shell/vmsp-sdk": "0.0.1"
+    "shell/vmsp-sdk": "1.0.0"
 }
 ```
 
 You can also view the package at:
-https://packagist.org/packages/shell/vmsp-sdk#0.0.1
+https://packagist.org/packages/shell/vmsp-sdk#1.0.0
 
 ## Initialize the API Client
 
-**_Note:_** Documentation for the client can be found [here.](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/0.0.1/doc/client.md)
+**_Note:_** Documentation for the client can be found [here.](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/1.0.0/doc/client.md)
 
 The following parameters are configurable for the API Client:
 
 | Parameter | Type | Description |
 |  --- | --- | --- |
 | url | `string(UrlEnum)` | This variable specifies the type of environment. Environments:<br><br>* `api.shell.com/na/ev` - Production<br>* `api-test.shell.com/na/ev` - TEST<br>*Default*: `UrlEnum::ENUM_APITESTSHELLCOMNAEV` |
-| environment | [`Environment`](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/0.0.1/README.md#environments) | The API environment. <br> **Default: `Environment.PRODUCTION`** |
+| environment | [`Environment`](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/1.0.0/README.md#environments) | The API environment. <br> **Default: `Environment.PRODUCTION`** |
 | timeout | `int` | Timeout for API calls in seconds.<br>*Default*: `0` |
 | enableRetries | `bool` | Whether to enable retries and backoff feature.<br>*Default*: `false` |
 | numberOfRetries | `int` | The number of retries to make.<br>*Default*: `0` |
@@ -49,9 +49,9 @@ The following parameters are configurable for the API Client:
 | retryOnTimeout | `bool` | Whether to retry on request timeout.<br>*Default*: `true` |
 | httpStatusCodesToRetry | `array` | Http status codes to retry against.<br>*Default*: `408, 413, 429, 500, 502, 503, 504, 521, 522, 524` |
 | httpMethodsToRetry | `array` | Http methods to retry against.<br>*Default*: `'GET', 'PUT'` |
-| proxyConfiguration | [`ProxyConfigurationBuilder`](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/0.0.1/doc/proxy-configuration-builder.md) | Represents the proxy configurations for API calls |
-| bearerAuthorizationCredentials | [`BearerAuthorizationCredentials`](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/0.0.1/doc/auth/oauth-2-bearer-token.md) | The Credentials Setter for OAuth 2 Bearer token |
-| ocpiAuthorizationCredentials | [`OcpiAuthorizationCredentials`](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/0.0.1/doc/auth/custom-header-signature.md) | The Credentials Setter for Custom Header Signature |
+| proxyConfiguration | [`ProxyConfigurationBuilder`](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/1.0.0/doc/proxy-configuration-builder.md) | Represents the proxy configurations for API calls |
+| bearerAuthorizationCredentials | [`BearerAuthorizationCredentials`](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/1.0.0/doc/auth/oauth-2-bearer-token.md) | The Credentials Setter for OAuth 2 Bearer token |
+| ocpiAuthorizationCredentials | [`OcpiAuthorizationCredentials`](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/1.0.0/doc/auth/custom-header-signature.md) | The Credentials Setter for Custom Header Signature |
 
 The API client can be initialized as follows:
 
@@ -92,35 +92,35 @@ The SDK can be configured to use a different environment for making API calls. A
 
 This API uses the following authentication schemes.
 
-* [`bearerAuthorization (OAuth 2 Bearer token)`](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/0.0.1/doc/auth/oauth-2-bearer-token.md)
-* [`ocpiAuthorization (Custom Header Signature)`](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/0.0.1/doc/auth/custom-header-signature.md)
+* [`bearerAuthorization (OAuth 2 Bearer token)`](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/1.0.0/doc/auth/oauth-2-bearer-token.md)
+* [`ocpiAuthorization (Custom Header Signature)`](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/1.0.0/doc/auth/custom-header-signature.md)
 
 ## List of APIs
 
-* [CD Rs PULL](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/0.0.1/doc/controllers/cd-rs-pull.md)
-* [CD Rs PUSH](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/0.0.1/doc/controllers/cd-rs-push.md)
-* [Commands Callback](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/0.0.1/doc/controllers/commands-callback.md)
-* [Locations PULL](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/0.0.1/doc/controllers/locations-pull.md)
-* [Locations PUSH](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/0.0.1/doc/controllers/locations-push.md)
-* [Sessions PULL](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/0.0.1/doc/controllers/sessions-pull.md)
-* [Sessions PUSH](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/0.0.1/doc/controllers/sessions-push.md)
-* [Tariffs PULL](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/0.0.1/doc/controllers/tariffs-pull.md)
-* [Tariffs PUSH](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/0.0.1/doc/controllers/tariffs-push.md)
-* [Account](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/0.0.1/doc/controllers/account.md)
-* [Commands](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/0.0.1/doc/controllers/commands.md)
+* [CD Rs PULL](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/1.0.0/doc/controllers/cd-rs-pull.md)
+* [CD Rs PUSH](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/1.0.0/doc/controllers/cd-rs-push.md)
+* [Commands Callback](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/1.0.0/doc/controllers/commands-callback.md)
+* [Locations PULL](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/1.0.0/doc/controllers/locations-pull.md)
+* [Locations PUSH](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/1.0.0/doc/controllers/locations-push.md)
+* [Sessions PULL](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/1.0.0/doc/controllers/sessions-pull.md)
+* [Sessions PUSH](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/1.0.0/doc/controllers/sessions-push.md)
+* [Tariffs PULL](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/1.0.0/doc/controllers/tariffs-pull.md)
+* [Tariffs PUSH](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/1.0.0/doc/controllers/tariffs-push.md)
+* [Account](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/1.0.0/doc/controllers/account.md)
+* [Commands](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/1.0.0/doc/controllers/commands.md)
 
 ## SDK Infrastructure
 
 ### Configuration
 
-* [ProxyConfigurationBuilder](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/0.0.1/doc/proxy-configuration-builder.md)
+* [ProxyConfigurationBuilder](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/1.0.0/doc/proxy-configuration-builder.md)
 
 ### HTTP
 
-* [HttpRequest](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/0.0.1/doc/http-request.md)
-* [HttpResponse](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/0.0.1/doc/http-response.md)
+* [HttpRequest](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/1.0.0/doc/http-request.md)
+* [HttpResponse](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/1.0.0/doc/http-response.md)
 
 ### Utilities
 
-* [ApiException](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/0.0.1/doc/api-exception.md)
+* [ApiException](https://www.github.com/sdks-io/vmsp-sdk-php-sdk/tree/1.0.0/doc/api-exception.md)
 
